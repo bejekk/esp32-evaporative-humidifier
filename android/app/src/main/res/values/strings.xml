@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Humidifier</string>
+    <string name="widget_label">Humidifier - Control</string>
+
+    <!-- Top bar & status -->
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_offline">Offline · %1$s</string>
+    <string name="status_wifi">%1$s · Wi-Fi %2$d dBm</string>
+    <string name="power_on">On</string>
+    <string name="power_off">Off</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_settings">Settings</string>
+    <string name="status_waiting_sensor">Waiting for sensor</string>
+
+    <!-- Metrics -->
+    <string name="dew_point">Dew %1$.1f°</string>
+    <string name="dew_point_empty">Dew --°</string>
+    <string name="rpm_fmt">%1$d RPM</string>
+    <string name="pwm_fmt">PWM %1$d%%</string>
+    <string name="pwm_night_fmt">PWM %1$d%% · Night</string>
+    <string name="bat_fmt">Bat %1$d%%</string>
+    <string name="pressure_fmt">%1$.0f hPa</string>
+    <string name="age_ago">%1$s ago</string>
+    <string name="status_reading">Reading…</string>
+    <string name="status_none">None</string>
+    <string name="label_sensor">Sensor</string>
+    <string name="label_bme_local">BME280 (local)</string>
+    <string name="label_xiaomi_room">Xiaomi (room)</string>
+
+    <!-- Comfort & work state -->
+    <string name="comfort_no_reading">No reading</string>
+    <string name="comfort_dry">Too dry</string>
+    <string name="comfort_optimal">Optimal</string>
+    <string name="comfort_humid">Humid</string>
+    <string name="work_off">Off</string>
+    <string name="work_humidifying">Humidifying</string>
+    <string name="work_standby">Standby</string>
+    <string name="work_manual">Manual mode</string>
+    <string name="work_stopped">Stopped</string>
+
+    <!-- Banners -->
+    <string name="banner_fan_stall">Fan is not spinning despite active PWM — check fan power.</string>
+    <string name="banner_sensor_stale">No fresh reading from sensor (>20 min) — Auto mode stopped the fan.</string>
+    <string name="banner_filter_due">Time to clean or replace the evaporative filter wick.</string>
+
+    <!-- Mode & control panels -->
+    <string name="mode_auto">Automatic</string>
+    <string name="mode_manual">Manual</string>
+    <string name="target_humidity">Target humidity</string>
+    <string name="hyst_bounds">On ≤ %1$d%% · Off ≥ %2$d%%</string>
+    <string name="label_hysteresis">Hysteresis</string>
+    <string name="label_auto_power">Humidifying power in Auto</string>
+    <string name="auto_quiet">Quiet</string>
+    <string name="auto_medium">Medium</string>
+    <string name="auto_strong">Strong</string>
+    <string name="auto_max">Max</string>
+    <string name="label_fan_speed">Fan speed</string>
+    <string name="btn_stop">Stop</string>
+
+    <!-- Quick tiles -->
+    <string name="tile_night_title">Night mode</string>
+    <string name="tile_night_limit">Limit %1$d%%</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_timer_title">Timer</string>
+
+    <!-- Charts & Tab 2 -->
+    <string name="chart_tab_both">Both</string>
+    <string name="chart_humidity">Humidity</string>
+    <string name="chart_temperature">Temperature</string>
+    <string name="chart_pts">%1$d pts</string>
+    <string name="chart_stats_hum">%1$s · Min %2$d%% · Max %3$d%%</string>
+    <string name="chart_stats_hum_empty">%1$s · 0 pts</string>
+    <string name="chart_stats_temp">Min %1$.1f° · Max %2$.1f°</string>
+    <string name="chart_hum_legend">● Xiaomi (blue)   ● BME280 (green)</string>
+    <string name="chart_temp_legend">● Xiaomi (amber)   ● BME280 (purple)</string>
+    <string name="chart_collecting">Collecting measurement history…</string>
+    <string name="chart_now">now</string>
+
+    <!-- Filter & settings card -->
+    <string name="filter_title">Evaporative filter</string>
+    <string name="filter_runtime">%1$.1f / %2$.0f h fan runtime</string>
+    <string name="btn_reset">Reset</string>
+    <string name="label_night_max">Night mode PWM limit</string>
+    <string name="label_auto_source">AUTO regulation source</string>
+    <string name="desc_auto_source">Auto: uses Xiaomi, falls back to BME280 when unavailable</string>
+    <string name="chip_auto">Auto</string>
+    <string name="label_bme_detail">BME280 (local I2C sensor)</string>
+    <string name="bme_not_detected">Not detected on I2C bus</string>
+    <string name="bme_bmp280_detected">Detected BMP280 (no humidity measurement)</string>
+    <string name="label_xiaomi_detail">Xiaomi BLE (optional)</string>
+    <string name="xiaomi_waiting">Waiting…</string>
+    <string name="xiaomi_connecting">Connecting to sensor…</string>
+    <string name="xiaomi_not_connected">Not connected (optional)</string>
+    <string name="btn_poll">Read</string>
+    <string name="btn_pin_widget">Add widget to home screen</string>
+    <string name="footer_uptime">%1$s · Uptime %2$s</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_control">Control</string>
+    <string name="nav_stats">Charts &amp; options</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="toast_refreshing_sensor">Refreshing Xiaomi sensor reading…</string>
+    <string name="toast_no_connection">No connection to ESP32</string>
+    <string name="dialog_reset_filter_title">Reset filter counter?</string>
+    <string name="dialog_reset_filter_msg">Resets the evaporative filter runtime counter to 0 h.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+
+    <string name="dialog_timer_title">Shutoff timer</string>
+    <string name="timer_off">Disable timer</string>
+    <string name="timer_1h">1 hour</string>
+    <string name="timer_2h">2 hours</string>
+    <string name="timer_4h">4 hours</string>
+    <string name="timer_8h">8 hours</string>
+
+    <string name="dialog_settings_title">App &amp; ESP32 Settings</string>
+    <string name="label_esp_host">ESP32 Wi-Fi address</string>
+    <string name="hint_esp_host">192.168.1.20 or humidifier.local</string>
+    <string name="label_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_pl">Polski</string>
+    <string name="toast_pin_widget_manual">Long-press home screen → Widgets → Humidifier</string>
+
+    <!-- Widget -->
+    <string name="widget_refreshing">Refreshing…</string>
+    <string name="widget_sending">Sending…</string>
+    <string name="widget_offline">No Wi-Fi to ESP32</string>
+    <string name="widget_no_conn">No connection to ESP32</string>
+    <string name="widget_tap_refresh">Tap refresh…</string>
+    <string name="widget_humidifying">Humidifying · %1$d RPM (%2$d%%)</string>
+    <string name="widget_standby">Standby · target %1$d%% ±%2$d%%</string>
+    <string name="widget_manual">Manual · %1$d RPM (%2$d%%)</string>
+    <string name="widget_btn_night">Night</string>
+    <string name="widget_btn_refresh">Refresh</string>
+</resources>

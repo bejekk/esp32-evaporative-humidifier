@@ -1,0 +1,22 @@
+# Sekrety lokalne (NIGDY nie wrzucać do repozytorium!)
+src/secrets.h
+xiaomi_backup_info.md
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Systemowe / tymczasowe
+.DS_Store
+Thumbs.db
+*.log
