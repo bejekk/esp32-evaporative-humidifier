@@ -141,7 +141,10 @@ Masz trzy możliwości (wszystkie wspierane automatycznie przez kod ESP32):
 
 Kod natywnej aplikacji w Kotlinie znajduje się w folderze [`android/`](android/). Aplikacja wspiera **język angielski** (domyślny) oraz **polski** (`values-pl`) — dopasowuje się automatycznie do języka systemu, a ponadto pozwala ręcznie przełączyć język w oknie ustawień.
 
-### Budowanie APK
+### Pobranie gotowego pliku APK
+Gotową aplikację do bezpośredniej instalacji na telefonie pobierzesz z zakładki **[Releases → Latest](https://github.com/bejekk/esp32-evaporative-humidifier/releases/latest)** (`EvaporativeHumidifier-v1.5.apk`).
+
+### Budowanie ze źródeł
 Wymagane: **JDK 17**, **Android SDK (API 34)** i **Gradle 8.7** (lub Android Studio):
 ```bash
 cd android
