@@ -141,7 +141,10 @@ All three operating modes are supported automatically:
 
 The native Kotlin Android app lives in [`android/`](android/). It supports **English** (default) and **Polish** (`values-pl`), following the device language automatically or switchable manually in the app's Settings dialog.
 
-### Building the APK
+### Download Prebuilt APK
+Grab the ready-to-install APK directly from **[Releases → Latest](https://github.com/bejekk/esp32-evaporative-humidifier/releases/latest)** (`EvaporativeHumidifier-v1.5.apk`).
+
+### Building from Source
 Requires **JDK 17**, **Android SDK (API 34)**, and **Gradle 8.7** (or Android Studio):
 ```bash
 cd android
